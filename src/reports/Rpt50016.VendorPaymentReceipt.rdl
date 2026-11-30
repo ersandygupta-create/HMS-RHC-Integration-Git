@@ -11,7 +11,7 @@
       <am:Name>MSRB</am:Name>
       <am:Version>15.1.30001.02</am:Version>
     </am:UpdatedBy>
-    <am:LastModifiedTimestamp>2026-06-03T13:02:30.7909630Z</am:LastModifiedTimestamp>
+    <am:LastModifiedTimestamp>2026-11-30T06:06:05.7343131Z</am:LastModifiedTimestamp>
   </am:AuthoringMetadata>
   <AutoRefresh>0</AutoRefresh>
   <DataSources>
@@ -3338,7 +3338,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                       <Value>Payment Mode</Value>
                       <Style>
                         <FontFamily>Segoe UI</FontFamily>
-                        <FontSize>9pt</FontSize>
+                        <FontSize>8pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                       </Style>
                     </TextRun>
@@ -3349,7 +3349,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
               <Top>6.9014cm</Top>
               <Left>0.02736cm</Left>
               <Height>0.5cm</Height>
-              <Width>2.58503cm</Width>
+              <Width>2.20202cm</Width>
               <ZIndex>15</ZIndex>
               <Style>
                 <Border>
@@ -3392,7 +3392,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                       <Value>Instrument Details</Value>
                       <Style>
                         <FontFamily>Segoe UI</FontFamily>
-                        <FontSize>9pt</FontSize>
+                        <FontSize>8pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                       </Style>
                     </TextRun>
@@ -3401,9 +3401,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>6.9014cm</Top>
-              <Left>2.61858cm</Left>
+              <Left>2.22938cm</Left>
               <Height>0.5cm</Height>
-              <Width>3.28267cm</Width>
+              <Width>2.8578cm</Width>
               <ZIndex>16</ZIndex>
               <Style>
                 <Border>
@@ -3446,7 +3446,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                       <Value>Issued From</Value>
                       <Style>
                         <FontFamily>Segoe UI</FontFamily>
-                        <FontSize>9pt</FontSize>
+                        <FontSize>8pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                       </Style>
                     </TextRun>
@@ -3455,9 +3455,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>6.89435cm</Top>
-              <Left>5.90125cm</Left>
+              <Left>5.08718cm</Left>
               <Height>0.5cm</Height>
-              <Width>5.3749cm</Width>
+              <Width>4.44118cm</Width>
               <ZIndex>17</ZIndex>
               <Style>
                 <Border>
@@ -3500,7 +3500,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                       <Value>TDS Amount</Value>
                       <Style>
                         <FontFamily>Segoe UI</FontFamily>
-                        <FontSize>9pt</FontSize>
+                        <FontSize>8pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                       </Style>
                     </TextRun>
@@ -3511,9 +3511,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>6.89435cm</Top>
-              <Left>11.25667cm</Left>
+              <Left>11.69764cm</Left>
               <Height>0.5cm</Height>
-              <Width>2.3126cm</Width>
+              <Width>2.50664cm</Width>
               <ZIndex>18</ZIndex>
               <Style>
                 <Border>
@@ -3556,7 +3556,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                       <Value>Amount</Value>
                       <Style>
                         <FontFamily>Segoe UI</FontFamily>
-                        <FontSize>9pt</FontSize>
+                        <FontSize>8pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                       </Style>
                     </TextRun>
@@ -3567,9 +3567,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>6.9014cm</Top>
-              <Left>13.56928cm</Left>
+              <Left>14.20428cm</Left>
               <Height>0.5cm</Height>
-              <Width>2.6499cm</Width>
+              <Width>2.0149cm</Width>
               <ZIndex>19</ZIndex>
               <Style>
                 <Border>
@@ -3612,7 +3612,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                       <Value>Total Amount</Value>
                       <Style>
                         <FontFamily>Segoe UI</FontFamily>
-                        <FontSize>9pt</FontSize>
+                        <FontSize>8pt</FontSize>
                         <FontWeight>Bold</FontWeight>
                       </Style>
                     </TextRun>
@@ -3677,7 +3677,7 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
               </Paragraphs>
               <Top>7.39435cm</Top>
               <Height>0.93862cm</Height>
-              <Width>2.61239cm</Width>
+              <Width>2.22938cm</Width>
               <ZIndex>21</ZIndex>
               <Style>
                 <Border>
@@ -3762,9 +3762,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>7.39787cm</Top>
-              <Left>2.61858cm</Left>
+              <Left>2.22938cm</Left>
               <Height>0.9351cm</Height>
-              <Width>3.28267cm</Width>
+              <Width>2.8578cm</Width>
               <ZIndex>22</ZIndex>
               <Style>
                 <Border>
@@ -3829,9 +3829,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>7.39435cm</Top>
-              <Left>5.90125cm</Left>
+              <Left>5.08718cm</Left>
               <Height>0.93862cm</Height>
-              <Width>5.3749cm</Width>
+              <Width>4.44118cm</Width>
               <ZIndex>23</ZIndex>
               <Style>
                 <Border>
@@ -3885,9 +3885,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>7.4014cm</Top>
-              <Left>11.25667cm</Left>
+              <Left>11.69764cm</Left>
               <Height>0.93157cm</Height>
-              <Width>2.3126cm</Width>
+              <Width>2.50664cm</Width>
               <ZIndex>24</ZIndex>
               <Style>
                 <Border>
@@ -3941,9 +3941,9 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 </Paragraph>
               </Paragraphs>
               <Top>7.40845cm</Top>
-              <Left>13.56928cm</Left>
+              <Left>14.20428cm</Left>
               <Height>0.92452cm</Height>
-              <Width>2.6499cm</Width>
+              <Width>2.0149cm</Width>
               <ZIndex>25</ZIndex>
               <Style>
                 <Border>
@@ -4147,6 +4147,118 @@ First(Fields!TotalPayment.Value), 1)</Hidden>
                 <Border>
                   <Style>None</Style>
                 </Border>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox106">
+              <rd:DefaultName>Textbox94</rd:DefaultName>
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>Ext. Doc No.</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <FontWeight>Bold</FontWeight>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>6.9014cm</Top>
+              <Left>9.4987cm</Left>
+              <Height>0.5cm</Height>
+              <Width>2.19894cm</Width>
+              <ZIndex>31</ZIndex>
+              <Style>
+                <Border>
+                  <Style>Solid</Style>
+                </Border>
+                <TopBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </TopBorder>
+                <BottomBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </BottomBorder>
+                <LeftBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </LeftBorder>
+                <RightBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </RightBorder>
+                <PaddingLeft>2pt</PaddingLeft>
+                <PaddingRight>2pt</PaddingRight>
+                <PaddingTop>2pt</PaddingTop>
+                <PaddingBottom>2pt</PaddingBottom>
+              </Style>
+            </Textbox>
+            <Textbox Name="Textbox107">
+              <rd:DefaultName>Textbox94</rd:DefaultName>
+              <CanGrow>true</CanGrow>
+              <KeepTogether>true</KeepTogether>
+              <Paragraphs>
+                <Paragraph>
+                  <TextRuns>
+                    <TextRun>
+                      <Value>=First(Fields!BLEExt_Doc_No.Value, "DataSet_Result")</Value>
+                      <Style>
+                        <FontFamily>Segoe UI</FontFamily>
+                        <FontSize>8pt</FontSize>
+                        <Format>#,0.00</Format>
+                      </Style>
+                    </TextRun>
+                  </TextRuns>
+                  <Style>
+                    <TextAlign>Right</TextAlign>
+                  </Style>
+                </Paragraph>
+              </Paragraphs>
+              <Top>7.40845cm</Top>
+              <Left>9.4987cm</Left>
+              <Height>0.93157cm</Height>
+              <Width>2.19894cm</Width>
+              <ZIndex>32</ZIndex>
+              <Style>
+                <Border>
+                  <Style>Solid</Style>
+                </Border>
+                <TopBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </TopBorder>
+                <BottomBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </BottomBorder>
+                <LeftBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </LeftBorder>
+                <RightBorder>
+                  <Color>Black</Color>
+                  <Style>Solid</Style>
+                  <Width>1pt</Width>
+                </RightBorder>
                 <PaddingLeft>2pt</PaddingLeft>
                 <PaddingRight>2pt</PaddingRight>
                 <PaddingTop>2pt</PaddingTop>
@@ -4519,6 +4631,9 @@ End Function</Code>
         </Field>
         <Field Name="ChequeDate">
           <DataField>ChequeDate</DataField>
+        </Field>
+        <Field Name="BLEExt_Doc_No">
+          <DataField>BLEExt_Doc_No</DataField>
         </Field>
         <Field Name="IssueBankName">
           <DataField>IssueBankName</DataField>

@@ -177,6 +177,7 @@ report 50016 "EDC Vendor - Payment Advice"
                 column(ChequeDate; ChequeDate)
                 {
                 }
+                column(BLEExt_Doc_No; ExtDocNo) { }
                 column(IssueBankName; IssueBankName)
                 {
                 }
@@ -516,6 +517,7 @@ report 50016 "EDC Vendor - Payment Advice"
                     decPaymentAmount := Abs(BankAccountLedgerEntry."Amount (LCY)");
                     ChequeNo := BankAccountLedgerEntry."Cheque No." + '' + BankAccountLedgerEntry."EDC UTR No.";
                     ChequeDate := BankAccountLedgerEntry."Cheque Date";
+                    ExtDocNo := BankAccountLedgerEntry."External Document No.";
                     if BankAccount.Get(BankAccountLedgerEntry."Bank Account No.") then
                         IssueBankName := BankAccount.Name;
                     IssueBankAccountNo := BankAccount."Bank Account No.";
@@ -627,6 +629,7 @@ report 50016 "EDC Vendor - Payment Advice"
         CalcStatistics: Codeunit "Calculate Statistics";
         FormatAddr: Codeunit "Format Address";
         ChequeNo: Code[60];
+        ExtDocNo: Text[35];
         ChequeDate: Date;
         AppliedAmount: Decimal;
         AppliedTDSAmt: Decimal;
